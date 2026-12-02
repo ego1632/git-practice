@@ -1,0 +1,17 @@
+{
+  "student": "Rogov Egor",
+  "age": 18,
+  "modules": [
+    "github",
+    "html",
+    "git bash",
+    "git",
+    "ssh"
+  ],
+  "deploy": {
+    "group": "ИТ11-26-9Б",
+    "path": "it11-26-11/rogov",
+    "host": "45.147.178.218"
+  },
+  "generatedAt": "2026-12-02T12:33:39.459Z"
+}
